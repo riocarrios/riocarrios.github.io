@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Explorer | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <div class="page-backdrop"></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="home.html" class="brand-link">
+        <div class="subject-logo" aria-hidden="true">
+          <span class="subject-logo__book"></span>
+          <span class="subject-logo__pen"></span>
+        </div>
+        <div>
+          <p class="overline dark">English Subject</p>
+          <h1>English Explorer</h1>
+        </div>
+      </a>
+
+      <nav class="header-nav" aria-label="Main Navigation">
+        <a href="home.html" class="nav-btn active">Home</a>
+        <a href="about.html" class="nav-btn">About</a>
+        <details class="nav-dropdown">
+          <summary class="nav-btn">Lessons</summary>
+          <div class="nav-dropdown__menu">
+            <a href="curriculum.html">All Quarters</a>
+            <a href="quarter1.html">1st Quarter</a>
+            <a href="quarter2.html">2nd Quarter</a>
+            <a href="quarter3.html">3rd Quarter</a>
+            <a href="quarter4.html">4th Quarter</a>
+          </div>
+        </details>
+        <a href="games.html" class="nav-btn">Games</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="hero-grid">
+      <section class="hero-panel hero-panel--primary reveal">
+        <p class="eyebrow">Language • Literature • Expression</p>
+        <h2>
+          Learn English with
+          <span class="typing-line">
+            <span id="typing-text"></span>
+            <span class="cursor" aria-hidden="true"></span>
+          </span>
+        </h2>
+        <p class="lead">
+          Explore grammar, reading, speaking, and writing in a clean website made for students who want to grow their confidence in English.
+        </p>
+
+        <div class="button-row">
+          <a href="curriculum.html" class="btn btn-primary">View Lessons</a>
+          <a href="about.html" class="btn btn-secondary">Why English Matters</a>
+        </div>
+
+        <div class="quote-card">
+          <p class="quote-card__label">Daily Inspiration</p>
+          <p class="quote-card__text">"Reading gives us a place to go when we have to stay where we are."</p>
+        </div>
+      </section>
+
+      <aside class="hero-panel hero-panel--light reveal delay-1">
+        <div class="mini-topper">
+          <p class="overline dark">Featured Areas</p>
+          <span class="status-pill">Student Friendly</span>
+        </div>
+
+        <div class="feature-list">
+          <article class="feature-card">
+            <span class="card-icon">Aa</span>
+            <div>
+              <h3>Vocabulary</h3>
+              <p>Build stronger words and clearer sentence meaning.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <span class="card-icon">Rd</span>
+            <div>
+              <h3>Reading</h3>
+              <p>Understand passages, poems, stories, and main ideas.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <span class="card-icon">Wr</span>
+            <div>
+              <h3>Writing</h3>
+              <p>Organize ideas into paragraphs, essays, and reflections.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="image-showcase">
+          <div class="image-showcase__content">
+            <p class="overline">English Journey</p>
+            <p>Read. Think. Write. Speak.</p>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="content-strip reveal delay-1">
+      <article class="info-block">
+        <p class="overline dark">Clean Design</p>
+        <h3>A real website feel</h3>
+        <p>
+          This homepage now uses a proper website structure with a shared header, footer, cleaner spacing, and navigation that leads to separate pages.
+        </p>
+      </article>
+      <article class="info-block">
+        <p class="overline dark">English Theme</p>
+        <h3>Background inspired by books</h3>
+        <p>
+          The background uses soft paper tones, library-inspired color, and academic visuals to make the site feel connected to English subject learning.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

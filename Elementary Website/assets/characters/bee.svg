@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Spell Bee mascot">
+  <defs>
+    <linearGradient id="beeBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe074" />
+      <stop offset="100%" stop-color="#ffbf3b" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="42" fill="#fff8df" />
+  <ellipse cx="100" cy="116" rx="64" ry="56" fill="url(#beeBody)" />
+  <ellipse cx="66" cy="74" rx="20" ry="24" fill="#e9f5ff" stroke="#b8dff7" stroke-width="4" />
+  <ellipse cx="134" cy="74" rx="20" ry="24" fill="#e9f5ff" stroke="#b8dff7" stroke-width="4" />
+  <rect x="44" y="100" width="112" height="12" rx="6" fill="#24355f" />
+  <rect x="42" y="124" width="116" height="12" rx="6" fill="#24355f" />
+  <circle cx="78" cy="112" r="9" fill="#1f2f56" />
+  <circle cx="122" cy="112" r="9" fill="#1f2f56" />
+  <circle cx="74" cy="108" r="3" fill="#fff" />
+  <circle cx="118" cy="108" r="3" fill="#fff" />
+  <path d="M78 144 C88 152, 112 152, 122 144" fill="none" stroke="#1f2f56" stroke-width="6" stroke-linecap="round" />
+  <line x1="88" y1="56" x2="74" y2="38" stroke="#1f2f56" stroke-width="5" stroke-linecap="round" />
+  <line x1="112" y1="56" x2="126" y2="38" stroke="#1f2f56" stroke-width="5" stroke-linecap="round" />
+  <circle cx="72" cy="36" r="6" fill="#ff8a7a" />
+  <circle cx="128" cy="36" r="6" fill="#ff8a7a" />
+</svg>

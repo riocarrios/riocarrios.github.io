@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Wise Owl mascot">
+  <defs>
+    <linearGradient id="owlBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd98a" />
+      <stop offset="100%" stop-color="#ffb34f" />
+    </linearGradient>
+    <linearGradient id="owlWing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5a13c" />
+      <stop offset="100%" stop-color="#e7882a" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="42" fill="#fff7e8" />
+  <circle cx="100" cy="104" r="72" fill="url(#owlBody)" />
+  <ellipse cx="62" cy="110" rx="18" ry="34" fill="url(#owlWing)" />
+  <ellipse cx="138" cy="110" rx="18" ry="34" fill="url(#owlWing)" />
+  <circle cx="74" cy="92" r="26" fill="#fff" />
+  <circle cx="126" cy="92" r="26" fill="#fff" />
+  <circle cx="74" cy="92" r="12" fill="#2f3d70" />
+  <circle cx="126" cy="92" r="12" fill="#2f3d70" />
+  <circle cx="70" cy="88" r="4" fill="#fff" />
+  <circle cx="122" cy="88" r="4" fill="#fff" />
+  <polygon points="100,102 86,126 114,126" fill="#ef6a30" />
+  <path d="M72 144 C84 158, 116 158, 128 144" fill="none" stroke="#253a6b" stroke-width="6" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Explorer | Spelling Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="spelling">
+  <div class="page-backdrop"></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="home.html" class="brand-link">
+        <div class="subject-logo" aria-hidden="true">
+          <span class="subject-logo__book"></span>
+          <span class="subject-logo__pen"></span>
+        </div>
+        <div>
+          <p class="overline dark">English Subject</p>
+          <h1>English Explorer</h1>
+        </div>
+      </a>
+
+      <nav class="header-nav" aria-label="Main Navigation">
+        <a href="home.html" class="nav-btn">Home</a>
+        <a href="about.html" class="nav-btn">About</a>
+        <details class="nav-dropdown">
+          <summary class="nav-btn">Lessons</summary>
+          <div class="nav-dropdown__menu">
+            <a href="curriculum.html">All Quarters</a>
+            <a href="quarter1.html">1st Quarter</a>
+            <a href="quarter2.html">2nd Quarter</a>
+            <a href="quarter3.html">3rd Quarter</a>
+            <a href="quarter4.html">4th Quarter</a>
+          </div>
+        </details>
+        <a href="games.html" class="nav-btn active">Games</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="game-page reveal">
+      <div class="game-stage game-stage--spell">
+        <div class="game-stage__header">
+          <div>
+            <p class="eyebrow">Spelling Game</p>
+            <h2 class="game-stage__title">Read the clue and spell the word.</h2>
+          </div>
+          <a class="btn btn-game-secondary" href="games.html">Back to Games</a>
+        </div>
+
+        <div class="game-scoreboard">
+          <span>Score</span>
+          <strong id="spelling-score">0</strong>
+        </div>
+
+        <div class="game-character game-character--spell" aria-hidden="true">
+          <div class="game-character__bubble">Spell Bee</div>
+          <img class="game-character__img" src="assets/characters/bee.svg" alt="">
+        </div>
+
+        <div class="game-stage__body">
+          <p class="game-clue" id="spelling-clue">A place where we borrow books.</p>
+          <label class="game-label" for="spelling-input">Type your answer</label>
+          <input class="game-input" id="spelling-input" type="text" autocomplete="off" placeholder="Write the word here">
+          <div class="game-actions">
+            <button class="btn btn-game-secondary" id="spelling-hear" type="button">Hear Word</button>
+            <button class="btn btn-game" id="spelling-check" type="button">Check Answer</button>
+            <button class="btn btn-game-secondary" id="spelling-next" type="button">Next Clue</button>
+          </div>
+          <p class="game-feedback" id="spelling-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer>
+    <div class="site-footer">
+      <div class="footer-side footer-side-left">
+        <img src="logo/logo1.png" alt="PUP logo" class="footer-image">
+      </div>
+        <div class="footer-center">
+          <div class="footer-copy">
+            <strong>Polytechnic University of the Philippines Lopez Quezon Campus</strong>
+            <span>Diploma in Computer Engineering Technology</span>
+            <span>Institute of Computer Engineers and Payoneer of Technology</span>
+          </div>
+          <div class="footer-meta">
+            <span>&copy; 2026 Logic Circuits and Design</span>
+          </div>
+        </div>
+      <div class="footer-side footer-side-right">
+        <img src="logo/logo2.jpg" alt="Computer Engineering Technology logo" class="footer-image">
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

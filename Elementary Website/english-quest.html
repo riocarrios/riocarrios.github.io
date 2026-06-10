@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Explorer | Grade 2 English Quest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="english-quest">
+  <div class="page-backdrop"></div>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="home.html" class="brand-link">
+        <div class="subject-logo" aria-hidden="true">
+          <span class="subject-logo__book"></span>
+          <span class="subject-logo__pen"></span>
+        </div>
+        <div>
+          <p class="overline dark">English Subject</p>
+          <h1>English Explorer</h1>
+        </div>
+      </a>
+
+      <nav class="header-nav" aria-label="Main Navigation">
+        <a href="home.html" class="nav-btn">Home</a>
+        <a href="about.html" class="nav-btn">About</a>
+        <details class="nav-dropdown">
+          <summary class="nav-btn">Lessons</summary>
+          <div class="nav-dropdown__menu">
+            <a href="curriculum.html">All Quarters</a>
+            <a href="quarter1.html">1st Quarter</a>
+            <a href="quarter2.html">2nd Quarter</a>
+            <a href="quarter3.html">3rd Quarter</a>
+            <a href="quarter4.html">4th Quarter</a>
+          </div>
+        </details>
+        <a href="games.html" class="nav-btn active">Games</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="quest-page reveal">
+      <div class="quest-shell">
+        <div class="quest-top">
+          <div>
+            <p class="eyebrow">Grade 2 English Quest</p>
+            <h2 class="quest-title">Learn English by clearing mini missions.</h2>
+            <p class="quest-lead">Answer words, grammar, and sentence challenges. Keep your lives and build your streak.</p>
+          </div>
+          <a class="btn btn-game-secondary" href="games.html">Back to Games</a>
+        </div>
+
+        <div class="quest-hud">
+          <div class="quest-pill"><span>Stage</span><strong id="quest-level">1</strong></div>
+          <div class="quest-pill"><span>XP</span><strong id="quest-score">0</strong></div>
+          <div class="quest-pill"><span>Best XP</span><strong id="quest-best">0</strong></div>
+          <div class="quest-pill"><span>Stars</span><strong id="quest-stars">0</strong></div>
+          <div class="quest-pill"><span>Streak</span><strong id="quest-streak">0</strong></div>
+          <div class="quest-pill"><span>Lives</span><strong id="quest-lives">3</strong></div>
+          <div class="quest-pill"><span>Timer</span><strong id="quest-timer">25</strong></div>
+          <div class="quest-pill"><span>Mission</span><strong id="quest-mission">1/6</strong></div>
+        </div>
+
+        <div class="quest-map" id="quest-map">
+          <button class="quest-map__node active" data-stage="1" type="button">Stage 1<br><small>Vocabulary</small></button>
+          <button class="quest-map__node" data-stage="2" type="button">Stage 2<br><small>Grammar</small></button>
+          <button class="quest-map__node" data-stage="3" type="button">Stage 3<br><small>Reading</small></button>
+          <button class="quest-map__node" data-stage="4" type="button">Stage 4<br><small>Mixed Boss</small></button>
+        </div>
+
+        <div class="quest-progress">
+          <span>Progress</span>
+          <div class="quest-progress__track">
+            <div class="quest-progress__bar" id="quest-progress-bar"></div>
+          </div>
+        </div>
+
+        <div class="quest-stage">
+          <div class="quest-stage__mascot" aria-hidden="true">
+            <img src="assets/characters/owl.svg" alt="">
+            <p>Coach Owl</p>
+          </div>
+
+          <div class="quest-stage__content">
+            <p class="quest-question-label" id="quest-type">Word Meaning</p>
+            <p class="quest-question" id="quest-question">Choose the word that means "very small".</p>
+
+            <div class="quest-options" id="quest-options"></div>
+
+            <div class="quest-input-wrap" id="quest-input-wrap">
+              <label class="game-label" for="quest-input">Type your answer</label>
+              <input class="game-input" id="quest-input" type="text" autocomplete="off" placeholder="Write your answer">
+            </div>
+
+            <div class="quest-actions">
+              <button class="btn btn-game-secondary" id="quest-hear" type="button">Hear Prompt</button>
+              <button class="btn btn-game" id="quest-check" type="button">Check</button>
+              <button class="btn btn-game-secondary" id="quest-next" type="button">Next</button>
+              <button class="btn btn-game-secondary" id="quest-restart" type="button">Restart</button>
+            </div>
+
+            <p class="game-feedback" id="quest-feedback" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="site-footer">
+      <div class="footer-side footer-side-left">
+        <img src="logo/logo1.png" alt="PUP logo" class="footer-image">
+      </div>
+      <div class="footer-center">
+        <div class="footer-copy">
+          <strong>Polytechnic University of the Philippines Lopez Quezon Campus</strong>
+          <span>Diploma in Computer Engineering Technology</span>
+          <span>Institute of Computer Engineers and Payoneer of Technology</span>
+        </div>
+        <div class="footer-meta">
+          <span>&copy; 2026 Logic Circuits and Design</span>
+        </div>
+      </div>
+      <div class="footer-side footer-side-right">
+        <img src="logo/logo2.jpg" alt="Computer Engineering Technology logo" class="footer-image">
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
